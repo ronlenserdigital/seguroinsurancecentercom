@@ -53,6 +53,12 @@ const WEB3FORMS_ACCESS_KEY = '8d3f79bb-68c3-428b-966e-adf925560724';
       if (text !== undefined) el.textContent = text;
     });
 
+    // Swap links to the matching English or Spanish coverage page
+    document.querySelectorAll('[data-href-en]').forEach((el) => {
+      const href = el.dataset[lang === 'es' ? 'hrefEs' : 'hrefEn'];
+      if (href) el.setAttribute('href', href);
+    });
+
     // Swap placeholders
     document.querySelectorAll('[data-en-placeholder]').forEach((el) => {
       const placeholder = el.dataset[`${lang}Placeholder`];
@@ -263,6 +269,7 @@ const WEB3FORMS_ACCESS_KEY = '8d3f79bb-68c3-428b-966e-adf925560724';
       try {
         const result = await submitToWeb3Forms(form, formLabel);
         if (result.success) {
+          if (window.seguroTrack) window.seguroTrack('generate_lead', { form_name: formLabel });
           btn.disabled = false;
           btn.innerHTML = originalHTML;
           showSuccessState(form, lang, successMessage);
