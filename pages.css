@@ -524,3 +524,21 @@
 
 /* Solid nav so the logo's white background blends in */
 .nav { background: var(--white); }
+
+/* ---------- Footer: statewide service areas ---------- */
+.footer-areas {
+  margin: -28px 0 32px;
+  padding-bottom: 28px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+.footer-areas-title {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  color: var(--white);
+  margin-bottom: 6px;
+}
+.footer-areas-list {
+  font-size: 13.5px;
+  line-height: 1.7;
+  color: var(--gray-400);
+}
