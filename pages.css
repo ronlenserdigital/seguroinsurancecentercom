@@ -603,3 +603,6 @@
   .embed-help { margin: 32px 12px 0; padding: 22px 20px; }
   .embed-help-actions, .embed-help-actions .btn { width: 100%; }
 }
+
+/* Keep the embed clear of the sticky nav when jumping to #embed */
+.embed-body { scroll-margin-top: 84px; }
