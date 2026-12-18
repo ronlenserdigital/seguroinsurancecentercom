@@ -9,6 +9,10 @@
      click_call      someone tapped a phone number
      click_text      someone tapped a text (SMS) link
      click_whatsapp  someone tapped a WhatsApp link
+     click_get_quote     someone tapped a Get a Quote button (EN or ES)
+     click_client_login  someone tapped a Client Login link (EN or ES)
+     Note: what happens inside the EZLynx quote and login windows is
+     tracked in EZLynx, not here.
 --------------------------------------------- */
 (function () {
   'use strict';
@@ -57,6 +61,10 @@
       window.seguroTrack('click_text', params);
     } else if (/wa\.me|whatsapp\.com/i.test(href)) {
       window.seguroTrack('click_whatsapp', params);
+    } else if (/^\/(quote|es\/cotizacion)\/?$/.test(href) || /quote\.aspx/i.test(href)) {
+      window.seguroTrack('click_get_quote', params);
+    } else if (/^\/(client-login|es\/portal-clientes)\/?$/.test(href) || /EzlynxCustomerService/i.test(href)) {
+      window.seguroTrack('click_client_login', params);
     }
   }, true);
 })();

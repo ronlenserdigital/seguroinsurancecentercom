@@ -60,4 +60,32 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://seguroinsurancecenter.com/es/seguro-para-no-propietarios/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://seguroinsurancecenter.com/non-owner-insurance/" />
   </url>
+  <url>
+    <loc>https://seguroinsurancecenter.com/quote/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seguroinsurancecenter.com/quote/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://seguroinsurancecenter.com/es/cotizacion/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seguroinsurancecenter.com/quote/" />
+  </url>
+  <url>
+    <loc>https://seguroinsurancecenter.com/es/cotizacion/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seguroinsurancecenter.com/quote/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://seguroinsurancecenter.com/es/cotizacion/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seguroinsurancecenter.com/quote/" />
+  </url>
+  <url>
+    <loc>https://seguroinsurancecenter.com/client-login/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seguroinsurancecenter.com/client-login/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://seguroinsurancecenter.com/es/portal-clientes/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seguroinsurancecenter.com/client-login/" />
+  </url>
+  <url>
+    <loc>https://seguroinsurancecenter.com/es/portal-clientes/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seguroinsurancecenter.com/client-login/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://seguroinsurancecenter.com/es/portal-clientes/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seguroinsurancecenter.com/client-login/" />
+  </url>
 </urlset>

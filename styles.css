@@ -2753,3 +2753,96 @@ input[type="date"] {
     font-size: 12px;
   }
 }
+
+/* ============================================
+   ONLINE QUOTE + CLIENT LOGIN BUTTONS
+   ============================================ */
+.btn-quote {
+  background: var(--white);
+  color: var(--navy);
+  box-shadow: 0 6px 18px -6px rgba(0, 0, 0, 0.45);
+}
+.btn-quote:hover {
+  background: var(--teal-light);
+  color: var(--navy-darkest);
+  transform: translateY(-2px);
+}
+.btn-quote-dark {
+  background: var(--navy);
+  color: var(--white);
+  box-shadow: 0 6px 18px -6px rgba(19, 39, 71, 0.45);
+}
+.btn-quote-dark:hover {
+  background: var(--teal);
+  color: var(--white);
+}
+
+.nav-links a.nav-quote {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: var(--teal);
+  color: var(--white);
+  font-weight: 600;
+}
+.nav-links a.nav-quote:hover,
+.nav-links a.nav-quote.is-current {
+  background: var(--teal-dark);
+  color: var(--white);
+}
+
+@media (max-width: 1240px) and (min-width: 981px) {
+  .nav-links a { padding: 10px 11px; font-size: 13.5px; }
+  .nav-cta span { display: none; }
+  .nav-cta { padding: 11px 14px; }
+}
+
+@media (max-width: 980px) {
+  .nav-links a.nav-quote,
+  .nav-links a.nav-quote.is-current {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    padding: 15px 20px;
+    border-radius: 999px;
+    border-bottom: none;
+    background: var(--teal);
+    color: var(--white);
+  }
+}
+
+.services-cta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 36px;
+}
+
+.contact-online {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: -24px 0 36px;
+}
+
+.quote-card-online {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 14px;
+  padding: 13px 16px;
+  border: 1px dashed rgba(255, 255, 255, 0.28);
+  border-radius: 12px;
+  font-size: 13.5px;
+  line-height: 1.4;
+  color: var(--gray-200);
+  transition: border-color 0.2s, background 0.2s;
+}
+.quote-card-online svg { flex-shrink: 0; color: var(--teal-light); }
+.quote-card-online strong { color: var(--white); }
+.quote-card-online:hover {
+  border-color: var(--teal-light);
+  background: rgba(255, 255, 255, 0.05);
+}
+.hero-card-online { margin-top: 18px; }
