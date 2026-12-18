@@ -606,3 +606,10 @@
 
 /* Keep the embed clear of the sticky nav when jumping to #embed */
 .embed-body { scroll-margin-top: 84px; }
+
+/* Fix: opening the mobile menu after scrolling made the sticky nav (and its close button) scroll away.
+   Lock scrolling on the root instead of turning body into its own scroll box. */
+@media (max-width: 980px) {
+  body.no-scroll { overflow: clip; }
+  html:has(body.no-scroll) { overflow: hidden; }
+}
